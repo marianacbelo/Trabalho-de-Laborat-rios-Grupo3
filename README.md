@@ -1,1 +1,1 @@
-# Trabalho-de-Laborat-rios-Grupo3
+# Trabalho-de-Laboratórios-Grupo3
